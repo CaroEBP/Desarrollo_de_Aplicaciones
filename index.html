@@ -1,11 +1,263 @@
 <!DOCTYPE html>
-<html>
+<html lang="es">
 <head>
-    <title>Mi primera página web</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AgroCultivo</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:#f8faf8;
+    color:#333;
+    line-height:1.6;
+}
+
+header{
+    background:#ffffff;
+    text-align:center;
+    padding:25px;
+    border-bottom:4px solid #4CAF50;
+}
+
+
+
+header h1{
+    color:#2E7D32;
+    font-size:50px;
+}
+
+header p{
+    color:#5f6f65;
+    font-size:20px;
+}
+
+nav{
+    background:#2E7D32;
+    text-align:center;
+    padding:15px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:20px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#d4f5d4;
+}
+
+main{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+section{
+    background:white;
+    margin:25px 0;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0px 3px 10px rgba(0,0,0,0.08);
+}
+
+h2{
+    color:#2E7D32;
+    margin-bottom:15px;
+}
+
+.imagen{
+    width:100%;
+    max-width:700px;
+    display:block;
+    margin:20px auto;
+    border-radius:12px;
+}
+
+ul{
+    margin-left:25px;
+}
+
+li{
+    margin:10px 0;
+}
+
+aside{
+    width:90%;
+    max-width:1200px;
+    margin:20px auto;
+    background:#E8F5E9;
+    padding:20px;
+    border-left:6px solid #2E7D32;
+    border-radius:10px;
+}
+
+iframe{
+    display:block;
+    margin:auto;
+    border-radius:10px;
+    max-width:100%;
+}
+
+footer{
+    background:#1B5E20;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:20px;
+}
+
+</style>
+
 </head>
+
 <body>
-<h1>Sistema de Gestión de Ventas</h1>
-<h2>Plataforma para administrar clientes, productos y facturación</h2>
-<h3>Desarrollado por Carolina Elizabeth Balcázar Pardo</h3>
+
+<header>
+
+<h1>AgroCultivo</h1>
+
+<p>Toda tu finca en una sola plataforma</p>
+
+</header>
+
+<nav>
+<a href="#inicio">Inicio</a>
+<a href="#quienes">Quiénes Somos</a>
+<a href="#servicios">Servicios</a>
+<a href="#contacto">Contacto</a>
+</nav>
+
+<main>
+
+<section id="inicio">
+
+<h2>Inicio</h2>
+
+<p>
+Bienvenido a AgroCultivo, una plataforma diseñada para agricultores,
+ganaderos, asociaciones agrícolas y emprendedores rurales.
+</p>
+
+</section>
+
+<section id="quienes">
+
+<h2>Quiénes Somos</h2>
+
+<article>
+
+<p>
+AgroCultivo es una plataforma web creada para ayudar a pequeños agricultores,
+ganaderos y asociaciones agrícolas a llevar un control eficiente de ingresos,
+gastos, inventarios, cultivos y animales. El sistema permite registrar la
+información de las actividades productivas y analizar ganancias y pérdidas.
+Además, facilita la administración de cultivos como cacao, banano, maíz,
+café, yuca, plátano y limón, junto con el control de ganado bovino, cerdos,
+gallinas, patos y cabras. Su objetivo es apoyar la modernización del sector
+agropecuario mediante herramientas digitales accesibles y fáciles de utilizar.
+</p>
+
+</article>
+
+<img src="cacao.jpg" alt="Cultivo de cacao" class="imagen">
+
+</section>
+
+<section id="servicios">
+
+<h2>Servicios</h2>
+
+<ul>
+<li>Registro de ingresos y gastos.</li>
+<li>Control de inventarios.</li>
+<li>Gestión de cultivos.</li>
+<li>Administración de animales.</li>
+<li>Reportes de ganancias y pérdidas.</li>
+</ul>
+
+</section>
+
+<section id="contacto">
+
+<h2>Contacto</h2>
+
+<p>
+Correo:
+<a href="mailto:info@agrocultivo.com">
+info@agrocultivo.com
+</a>
+</p>
+
+<p>
+Teléfono:
+<a href="tel:+593989746980">
++593989746980
+</a>
+</p>
+
+<p>
+Dirección:
+Camilo Ponce Enríquez-Azuay-Ecuador
+</p>
+
+<p>
+Facebook:
+<a href="https://www.facebook.com" target="_blank">
+AgroCultivo CB
+</a>
+</p>
+
+</section>
+
+<section>
+
+<h2>Video Informativo</h2>
+
+<iframe
+width="700"
+height="400"
+src="https://www.youtube.com/embed/iQxVZEe2p_s"
+title="Video AgroCultivo"
+allowfullscreen>
+</iframe>
+
+</section>
+
+</main>
+
+<aside>
+
+<h2>Información</h2>
+
+<p>
+Horario de atención: Lunes a Viernes de 08:00 a 17:00.
+</p>
+
+<p>
+Promoción especial para nuevos usuarios de AgroCultivo.
+</p>
+
+</aside>
+
+<footer>
+
+<p>Carolina Elizabeth Balcázar Pardo</p>
+
+<p>Desarrollo de Aplicaciones Web</p>
+
+<p>2026-2027</p>
+
+</footer>
+
 </body>
 </html>
