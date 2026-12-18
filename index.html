@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>AgroCultivo</title>
-
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
 <style>
 
 *{
@@ -48,7 +48,7 @@ nav{
 nav a{
     color:white;
     text-decoration:none;
-    margin:20px;
+    margin:0 8px;
     font-weight:bold;
 }
 
@@ -115,7 +115,34 @@ footer{
     padding:20px;
     margin-top:20px;
 }
+.navbar .navbar-nav .nav-item {
+    margin: 0;
+}
 
+.navbar .navbar-nav .nav-link {
+    padding: 8px 12px;
+    margin: 0;
+}/* Diseño para teléfonos y tabletas */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 32px;
+    }
+
+    header p {
+        font-size: 16px;
+    }
+
+    section {
+        padding: 15px;
+        margin: 15px 0;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+
+   
+}
 </style>
 
 </head>
@@ -130,11 +157,45 @@ footer{
 
 </header>
 
-<nav>
-<a href="#inicio">Inicio</a>
-<a href="#quienes">Quiénes Somos</a>
-<a href="#servicios">Servicios</a>
-<a href="#contacto">Contacto</a>
+<nav class="navbar navbar-expand-lg navbar-dark bg-success">
+    <div class="container">
+
+        <a class="navbar-brand fw-bold" href="#inicio">
+            AgroCultivo
+        </a>
+
+        <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#menuAgroCultivo"
+                aria-controls="menuAgroCultivo"
+                aria-expanded="false"
+                aria-label="Abrir menú de navegación">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menuAgroCultivo">
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#inicio">Inicio</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#quienes">Quiénes Somos</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#servicios">Servicios</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#contacto">Contacto</a>
+                </li>
+
+            </ul>
+        </div>
+
+    </div>
 </nav>
 
 <main>
@@ -148,13 +209,16 @@ Bienvenido a AgroCultivo, una plataforma diseñada para agricultores,
 ganaderos, asociaciones agrícolas y emprendedores rurales.
 </p>
 
+<a href="#servicios" class="btn btn-success mt-3">
+    Conoce nuestros servicios
+</a>
 </section>
 
 <section id="quienes">
 
 <h2>Quiénes Somos</h2>
-
-<article>
+<div class="row align-items-center g-4">
+<article class="col-md-6">
 
 <p>
 AgroCultivo es una plataforma web creada para ayudar a pequeños agricultores,
@@ -169,20 +233,80 @@ agropecuario mediante herramientas digitales accesibles y fáciles de utilizar.
 
 </article>
 
-<img src="cacao.jpg" alt="Cultivo de cacao" class="imagen">
-
+<div class="col-md-6">
+    <img src="cacao.jpg"
+         alt="Cultivo de cacao"
+         class="img-fluid rounded shadow-sm">
+</div>
+</div>
 </section>
 
 <section id="servicios">
 
 <h2>Servicios</h2>
 
-<ul>
-<li>Registro de ingresos y gastos.</li>
-<li>Control de inventarios.</li>
-<li>Gestión de cultivos.</li>
-<li>Administración de animales.</li>
-<li>Reportes de ganancias y pérdidas.</li>
+<ul class="row g-3 list-unstyled">
+
+    <li class="col-md-6 col-lg-4">
+        <div class="card h-100 shadow-sm">
+            <div class="card-body">
+                <h3 class="card-title h5">Ingresos y gastos</h3>
+                <p class="card-text">
+                    Registra los movimientos económicos de tu finca
+                    y controla tus ganancias y pérdidas.
+                </p>
+            </div>
+        </div>
+    </li>
+
+    <li class="col-md-6 col-lg-4">
+        <div class="card h-100 shadow-sm">
+            <div class="card-body">
+                <h3 class="card-title h5">Inventarios</h3>
+                <p class="card-text">
+                    Organiza tus productos, herramientas,
+                    insumos y recursos agrícolas.
+                </p>
+            </div>
+        </div>
+    </li>
+
+    <li class="col-md-6 col-lg-4">
+        <div class="card h-100 shadow-sm">
+            <div class="card-body">
+                <h3 class="card-title h5">Gestión de cultivos</h3>
+                <p class="card-text">
+                    Lleva un registro de siembras, cultivos,
+                    producción y cosechas.
+                </p>
+            </div>
+        </div>
+    </li>
+
+    <li class="col-md-6 col-lg-4">
+        <div class="card h-100 shadow-sm">
+            <div class="card-body">
+                <h3 class="card-title h5">Administración de animales</h3>
+                <p class="card-text">
+                    Controla la información de tus animales
+                    y las actividades ganaderas.
+                </p>
+            </div>
+        </div>
+    </li>
+
+    <li class="col-md-6 col-lg-4">
+        <div class="card h-100 shadow-sm">
+            <div class="card-body">
+                <h3 class="card-title h5">Reportes financieros</h3>
+                <p class="card-text">
+                    Consulta reportes de ganancias y pérdidas
+                    para tomar mejores decisiones.
+                </p>
+            </div>
+        </div>
+    </li>
+
 </ul>
 
 </section>
@@ -216,20 +340,54 @@ Facebook:
 AgroCultivo CB
 </a>
 </p>
+<h3 class="mt-4 mb-3">Envíanos un mensaje</h3>
 
+<form class="row g-3">
+
+    <div class="col-md-6">
+        <label for="nombre" class="form-label">Nombre completo</label>
+        <input type="text" class="form-control" id="nombre"
+               name="nombre" placeholder="Escribe tu nombre" required>
+    </div>
+
+    <div class="col-md-6">
+        <label for="correo" class="form-label">Correo electrónico</label>
+        <input type="email" class="form-control" id="correo"
+               name="correo" placeholder="Escribe tu correo" required>
+    </div>
+
+    <div class="col-12">
+        <label for="asunto" class="form-label">Asunto</label>
+        <input type="text" class="form-control" id="asunto"
+               name="asunto" placeholder="Motivo de tu consulta" required>
+    </div>
+
+    <div class="col-12">
+        <label for="mensaje" class="form-label">Mensaje</label>
+        <textarea class="form-control" id="mensaje" name="mensaje"
+                  rows="4" placeholder="Escribe tu mensaje" required></textarea>
+    </div>
+
+    <div class="col-12">
+        <button type="button" class="btn btn-success">
+            Enviar mensaje
+        </button>
+    </div>
+
+</form>
 </section>
 
 <section>
 
 <h2>Video Informativo</h2>
 
-<iframe
-width="700"
-height="400"
-src="https://www.youtube.com/embed/iQxVZEe2p_s"
-title="Video AgroCultivo"
-allowfullscreen>
-</iframe>
+<div class="ratio ratio-16x9">
+    <iframe
+        src="https://www.youtube.com/embed/iQxVZEe2p_s"
+        title="Video informativo AgroCultivo"
+        allowfullscreen>
+    </iframe>
+</div>
 
 </section>
 
@@ -258,6 +416,6 @@ Promoción especial para nuevos usuarios de AgroCultivo.
 <p>2026-2027</p>
 
 </footer>
-
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
